@@ -1,0 +1,91 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial,sans-serif;
+
+}
+body {
+    background:#f5f7fa;
+    color:#333;
+}
+/*Navbar*/
+.navbar {
+    background:#0a2540;
+    color:rgba(21, 158, 62, 0.58);
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    align-items: center;
+}
+.navbar {
+    color:rgb(17, 137, 107);
+    margin-left:20px;
+    text-decoration: none;
+
+}
+.navbar a:hover {
+    text-decoration:underline;
+}
+/*hero*/
+.hero {
+    background: linear-gradient(to righgt,#007bff, #00c6ff);
+    color:rgba(70, 151, 13, 0.895);
+    padding:100px 20px;
+    text-align:center;
+}
+.hero h2 {
+    font-size:36px;
+}
+.hero p {
+    margin:20px 0;
+    font-size: 18px;
+}
+.btn {
+    background:rgb(128, 152, 17);
+    color:#372b63c7;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+/*services*/
+.services {
+    padding: 60px 20px;
+    text-align:center;
+}
+.service-box {
+    background:oklab(78.57499999999999% -0.14593 0.01098 / 0.897);
+    margin:20px auto;
+    padding:25px;
+    max-width:300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+/*about*/
+.about {
+    background:#a71d1d;
+    padding: 60px 20px;
+    text-align: center;
+
+}
+/*contact*/
+.contact {
+    background:#0a2540;
+    color:white;
+    padding:60px 20px;
+    text-align: center;
+}
+.contact .btn {
+    background:rgb(31, 196, 95);
+    color:#0a2540;
+
+}
+/*footer*/
+footer {
+    background:#000;
+    color:#aaa;
+    text-align:center;
+    padding:15px;
+
+}
